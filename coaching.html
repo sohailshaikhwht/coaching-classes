@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Coaching Classes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Custom styles */
+        .hero-video {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+        }
+        .hero-video iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(225, 228, 28, 0.1), 0 10px 10px -5px rgba(185, 216, 13, 0.04);
+        }
+        .testimonial-avatar {
+            width: 60px;
+            height: 60px;
+        }
+        .chatbot-container {
+            transition: all 0.3s ease;
+        }
+        .chatbot-container.collapsed {
+            transform: translateY(calc(100% - 60px));
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex">
+                    <div class="flex-shrink-0 flex items-center">
+                        <img src="c:\Users\ACER\OneDrive\Desktop\project material\WhatsApp Image 2025-08-16 at 1.07.38 PM1.jpeg" alt="Classic Coaching Classes " class="h-8 w-auto">
+                        <span class="ml-2 text-xl font-bold text-indigo-600">Classic Coaching</span>
+                    </div>
+                    <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+                        <a href="#home" class="border-indigo-500 text-gray-900 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Home</a>
+                        <a href="#about" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">About Us</a>
+                        <a href="#courses" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Courses</a>
+                        <a href="#pricing" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Schedule & Pricing</a>
+                        <a href="#resources" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Resources</a>
+                    </div>
+                </div>
+                <div class="hidden sm:ml-6 sm:flex sm:items-center">
+                    <button id="contact-btn" class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-md text-sm font-medium">Contact Us</button>
+                </div>
+                <div class="-mr-2 flex items-center sm:hidden">
+                    <button id="mobile-menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500">
+                        <span class="sr-only">Open main menu</span>
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden sm:hidden">
+            <div class="pt-2 pb-3 space-y-1">
+                <a href="#home" class="bg-indigo-50 border-indigo-500 text-indigo-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Home</a>
+                <a href="#about" class="border-transparent text-gray-500 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">About Us</a>
+                <a href="#courses" class="border-transparent text-gray-500 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Courses</a>
+                <a href="#pricing" class="border-transparent text-gray-500 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Schedule & Pricing</a>
+                <a href="#resources" class="border-transparent text-gray-500 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Resources</a>
+                <div class="mt-4 pl-3">
+                    <button class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-md text-sm font-medium">Contact Us</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-yellow-700">
+        <div class="absolute inset-0">
+            <img class="w-full h-full object-cover opacity-20" >
+        </div>
+        <div class="relative max-w-7xl mx-auto py-24 px-4 sm:py-32 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+                Unlock Your <span class="text-indigo-200">Academic Potential</span>
+            </h1>
+            <p class="mt-6 max-w-3xl mx-auto text-xl text-indigo-100">
+                Personalized learning experiences powered by AI to help you excel in exams and beyond
+            </p>
+            <div class="mt-10 flex justify-center gap-4">
+                <a href="#demo" class="flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-indigo-700 bg-white hover:bg-indigo-50 md:py-4 md:text-lg md:px-10">
+                    Book Free Demo
+                </a>
+                <button id="watch-video" class="flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-500 bg-opacity-60 hover:bg-opacity-70 md:py-4 md:text-lg md:px-10">
+                    <i class="fas fa-play mr-2"></i> Watch Video
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Modal -->
+    <div id="video-modal" class="hidden fixed inset-0 z-50 overflow-y-auto">
+        <div class="flex items-center justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0">
+            <div class="fixed inset-0 transition-opacity" aria-hidden="true">
+                <div class="absolute inset-0 bg-gray-500 opacity-75"></div>
+            </div>
+            <span class="hidden sm:inline-block sm:align-middle sm:h-screen" aria-hidden="true">&#8203;</span>
+            <div class="inline-block align-bottom bg-white rounded-lg text-left overflow-hidden shadow-xl transform transition-all sm:my-8 sm:align-middle sm:max-w-4xl sm:w-full">
+                <div class="bg-white px-4 pt-5 pb-4 sm:p-6 sm:pb-4">
+                    <div class="sm:flex sm:items-start">
+                        <div class="mt-3 text-center sm:mt-0 sm:ml-4 sm:text-left w-full">
+                            <div class="flex justify-between items-center">
+                                <h3 class="text-lg leading-6 font-medium text-gray-900">Welcome to classiccoachingclasses</h3>
+                                <button id="close-modal" class="text-gray-400 hover:text-gray-500 focus:outline-none">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                            </div>
+                            <div class="mt-2 hero-video">
+                                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Introduction Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <section class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">Features</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Why Choose Classic Coaching Classes?
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+                    We combine expert teaching with cutting-edge technology to create the perfect learning environment
+                </p>
+            </div>
+
+            <div class="mt-10">
+                <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <div class="p-6">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-yellow-500 text-white">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h3 class="mt-4 text-lg leading-6 font-medium text-gray-900">AI-Powered Learning</h3>
+                            <p class="mt-2 text-base text-gray-500">
+                                Our adaptive learning system personalizes content to match your learning pace and style.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <div class="p-6">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-yellow-500 text-white">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                            <h3 class="mt-4 text-lg leading-6 font-medium text-gray-900">Expert Faculty</h3>
+                            <p class="mt-2 text-base text-gray-500">
+                                Learn from industry experts with decades of teaching experience and specialization.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <div class="p-6">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-yellow-500 text-white">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h3 class="mt-4 text-lg leading-6 font-medium text-gray-900">Interactive Content</h3>
+                            <p class="mt-2 text-base text-gray-500">
+                                Engage with interactive quizzes, simulations and real-world problem-solving exercises.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-12 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">About Us</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Transforming Education Through Technology
+                </p>
+            </div>
+
+            <div class="mt-10">
+                <div class="grid grid-cols-1 gap-10 md:grid-cols-2">
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900">Our Mission</h3>
+                        <p class="mt-4 text-lg text-gray-600">
+                            To make quality education accessible, engaging, and effective for every student through innovative teaching methods and cutting-edge technology.
+                        </p>
+                        
+                        <h3 class="mt-8 text-2xl font-bold text-gray-900">Our Vision</h3>
+                        <p class="mt-4 text-lg text-gray-600">
+                            We envision a world where every student receives personalized education tailored to their learning style, enabling them to reach their full potential.
+                        </p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="flex justify-center">
+                            <img src="c:\Users\ACER\OneDrive\Desktop\project material\our-Mission-Vision.jpg" alt="Team of diverse educators collaborating in a modern office" class="rounded-lg">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Faculty Section -->
+            <div class="mt-16">
+                <h3 class="text-2xl font-bold text-center text-gray-900">Meet Our Expert Faculty</h3>
+                <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                    <!-- Faculty 1 -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg">
+                        <div class="flex justify-center pt-6">
+                            <img src="c:\Users\ACER\OneDrive\Desktop\images.jpg" alt="Portrait of Dr. Sarah Johnson, Mathematics Professor with expertise in algebra, wearing formal attire" class="h-32 w-32 rounded-full">
+                        </div>
+                        <div class="p-6 text-center">
+                            <h4 class="text-lg font-bold text-gray-900">ms. shabina shaikh</h4>
+                            <p class="text-indigo-600">Mathematics Expert</p>
+                            <p class="mt-2 text-gray-600">
+                                15+ years experience teaching competitive exam mathematics, specializing in calculus and algebra.
+                            </p>
+                            <button class="mt-4 text-indigo-600 hover:text-indigo-800 text-sm font-medium" onclick="playFacultyVideo('sarah')">
+                                <i class="fas fa-play mr-1"></i> Watch Introduction
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Faculty 2 -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg">
+                        <div class="flex justify-center pt-6">
+                            <img src="https://placehold.co/200x200" alt="Portrait of Prof. Raj Patel, Science Educator demonstrating physics experiment" class="h-32 w-32 rounded-full">
+                        </div>
+                        <div class="p-6 text-center">
+                            <h4 class="text-lg font-bold text-gray-900">Prof. Hasan shaikh </h4>
+                            <p class="text-indigo-600">Science Maestro</p>
+                            <p class="mt-2 text-gray-600">
+                                Physics and chemistry specialist with innovative teaching methods for scientific concepts.
+                            </p>
+                            <button class="mt-4 text-indigo-600 hover:text-indigo-800 text-sm font-medium" onclick="playFacultyVideo('raj')">
+                                <i class="fas fa-play mr-1"></i> Watch Introduction
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Faculty 3 -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg">
+                        <div class="flex justify-center pt-6">
+                            <img src="c:\Users\ACER\OneDrive\Desktop\images (1).jpg" alt="Portrait of Ms. Emily Chen, Exam Strategies Coach speaking at seminar" class="h-32 w-32 rounded-full">
+                        </div>
+                        <div class="p-6 text-center">
+                            <h4 class="text-lg font-bold text-gray-900">prof. altaf khan </h4>
+                            <p class="text-indigo-600">Social studies</p>
+                            <p class="mt-2 text-gray-600">
+                                Helps students master time management and test-taking strategies for competitive exams.
+                            </p>
+                            <button class="mt-4 text-indigo-600 hover:text-indigo-800 text-sm font-medium" onclick="playFacultyVideo('emily')">
+                                <i class="fas fa-play mr-1"></i> Watch Introduction
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-12 bg-red-700 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-white-200 font-semibold tracking-wide uppercase">Testimonials</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-white sm:text-4xl">
+                    What Our Students Say
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-white-200 lg:mx-auto">
+                    Don't just take our word for it - hear from students whose lives we've transformed
+                </p>
+            </div>
+
+            <div class="mt-10">
+                <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-white bg-opacity-10 p-6 rounded-lg backdrop-filter backdrop-blur-sm">
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/80x80" alt="AI generated avatar of Priya K., 12th grade student standing in front of school" class="w-12 h-12 rounded-full">
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold">Priya K.</h4>
+                                <p class="text-indigo-200">11th Grade Student</p>
+                            </div>
+                        </div>
+                        <p class="mt-4 text-white">
+                            "The math concepts I struggled with for years finally clicked thanks to Dr. Johnson's teaching methods. I went from fearing math to loving it!"
+                        </p>
+                        <div class="mt-4 flex justify-end">
+                            <button onclick="playTestimonialAudio('testimonial1')" class="text-indigo-200 hover:text-white">
+                                <i class="fas fa-volume-up"></i> Listen
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="bg-white bg-opacity-10 p-6 rounded-lg backdrop-filter backdrop-blur-sm">
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/80x80" alt="AI generated avatar of Rohan M., engineering aspirant with books" class="w-12 h-12 rounded-full">
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold">Rohan M.</h4>
+                                <p class="text-indigo-200">10th Grade student/p>
+                            </div>
+                        </div>
+                        <p class="mt-4 text-white">
+                            "It really help me to get a good score in all the subject,speciall in English"
+                        </p>
+                        <div class="mt-4 flex justify-end">
+                            <button onclick="playTestimonialAudio('testimonial2')" class="text-indigo-200 hover:text-white">
+                                <i class="fas fa-volume-up"></i> Listen
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="bg-white bg-opacity-10 p-6 rounded-lg backdrop-filter backdrop-blur-sm">
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/80x80" alt="AI generated avatar of Priya K., 12th grade student standing in front of school" class="w-12 h-12 rounded-full">
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold">Renu</h4>
+                                <p class="text-indigo-200">parents</p>
+                            </div>
+                        </div>
+                        <p class="mt-4 text-white">
+                            "This class is very good in teaching every subject and this class teachers very helpful in teaching in subject so joined this class
+"
+                        </p>
+                        <div class="mt-4 flex justify-end">
+                            <button onclick="playTestimonialAudio('testimonial1')" class="text-indigo-200 hover:text-white">
+                                <i class="fas fa-volume-up"></i> Listen
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Testimonial 4 -->
+                    <div class="bg-white bg-opacity-10 p-6 rounded-lg backdrop-filter backdrop-blur-sm">
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/80x80" alt="AI generated avatar of Mrs. Agarwal, parent watching daughter study" class="w-12 h-12 rounded-full">
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold">Mrs. Agarwal</h4>
+                                <p class="text-indigo-200">Parent</p>
+                            </div>
+                        </div>
+                        <p class="mt-4 text-white">
+                            "The progress tracking system helps me stay informed about my child's learning journey. The transformation in her confidence is remarkable."
+                        </p>
+                        <div class="mt-4 flex justify-end">
+                            <button onclick="playTestimonialAudio('testimonial3')" class="text-indigo-200 hover:text-white">
+                                <i class="fas fa-volume-up"></i> Listen
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Testimonial 5 -->
+                    <div class="bg-white bg-opacity-10 p-6 rounded-lg backdrop-filter backdrop-blur-sm">
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/80x80" alt="AI generated avatar of Mrs. Agarwal, parent watching daughter study" class="w-12 h-12 rounded-full">
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold">Mrs.Tahir shaikh</h4>
+                                <p class="text-indigo-200">Parent</p>
+                            </div>
+                        </div>
+                        <p class="mt-4 text-white">
+                            I love this class, class teacher supports us and give us a wonderful knowledge I prefer you also to join in this class there are plenty of facilities for student if you wanna Brite your future or your child future then you can go for this classes I hope you will check this classes ,admission are open                        </p>
+                        <div class="mt-4 flex justify-end">
+                            <button onclick="playTestimonialAudio('testimonial3')" class="text-indigo-200 hover:text-white">
+                                <i class="fas fa-volume-up"></i> Listen
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">Learning Paths</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Our Comprehensive Courses
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+                    Structured programs tailored to different learning needs and academic goals
+                </p>
+            </div>
+
+            <div class="mt-10">
+                <!-- Course Tabs -->
+                <div class="border-b border-gray-200">
+                    <nav class="-mb-px flex space-x-8" id="course-tabs">
+                        <button class="active whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm border-indigo-500 text-indigo-600" data-category="all">
+                            All
+                        </button>
+                        <button class="whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm border-transparent hover:text-gray-700 hover:border-gray-300" data-category="foundation">
+                            Foundation
+                        </button>
+                        <button class="whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm border-transparent hover:text-gray-700 hover:border-gray-300" data-category="competitive">
+                            Competitive
+                        </button>
+                        <button class="whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm border-transparent hover:text-gray-700 hover:border-gray-300" data-category="college">
+                            College Prep
+                        </button>
+                    </nav>
+                </div>
+
+                <!-- Course Recommender -->
+                <div class="mt-8 p-6 bg-indigo-50 rounded-lg">
+                    <h3 class="text-lg font-medium text-gray-900">Not sure which course is right for you?</h3>
+                    <p class="mt-1 text-gray-600">Our AI recommender can suggest the best course based on your goals</p>
+                    <div class="mt-4 space-y-4">
+                        <div>
+                            <label for="goal" class="block text-sm font-medium text-gray-700">What are your academic goals?</label>
+                            <select id="goal" class="mt-1 block w-full pl-3 pr-10 py-2 text-base border-gray-300 focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm rounded-md">
+                                <option>Select your goal</option>
+                                <option value="high_school">Excel in school curriculum</option>
+                                <option value="college">Prepare for college admissions</option>
+                                <option value="skill">Improve problem-solving skills</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="strengths" class="block text-sm font-medium text-gray-700">Your strongest subject(s)</label>
+                            <select id="strengths" class="mt-1 block w-full pl-3 pr-10 py-2 text-base border-gray-300 focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm rounded-md">
+                                <option>Select your strengths</option>
+                                <option>Mathematics</option>
+                                <option>Physics</option>
+                                <option>Chemistry</option>
+                                <option>Biology</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="weakness" class="block text-sm font-medium text-gray-700">Your weakest subject(s)</label>
+                            <select id="weakness" class="mt-1 block w-full pl-3 pr-10 py-2 text-base border-gray-300 focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm rounded-md">
+                                <option>Select your weaknesses</option>
+                                <option>Mathematics</option>
+                                <option>Physics</option>
+                                <option>Chemistry</option>
+                                <option>Biology</option>
+                            </select>
+                        </div>
+                        <button id="recommend-btn" class="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-sm text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                            Get Course Recommendation
+                        </button>
+                    </div>
+                    <div id="recommendation-result" class="mt-4 hidden p-4 bg-white rounded-md shadow-sm border border-indigo-200">
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <i class="h-5 w-5 text-indigo-500 fas fa-lightbulb"></i>
+                            </div>
+                            <div class="ml-3">
+                                <h3 class="text-sm font-medium text-indigo-800">Our Recommendation</h3>
+                                <div id="recommended-course" class="mt-2 text-sm text-indigo-700">
+                                    <!-- Recommendation will appear here -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Courses Grid -->
+                <div id="courses-container" class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                    <!-- Course 1 -->
+                    <div class="course-card bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300" data-category="foundation">
+                        <img src="c:\Users\ACER\OneDrive\Desktop\download.png" alt="Mathematics textbook with equations and geometric shapes" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex items-baseline">
+                                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-indigo-100 text-indigo-800">
+                                    Foundation
+                                </span>
+                                <span class="ml-2 text-xs text-gray-500">Grades 9-10</span>
+                            </div>
+                            <h4 class="mt-2 text-lg font-bold text-gray-900">Complete Mathematics Mastery</h4>
+                            <p class="mt-1 text-gray-600">
+                                Comprehensive coverage of school curriculum with focus on conceptual understanding and application.
+                            </p>
+                            <div class="mt-4">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-indigo-600 font-medium">₹1,999/month</span>
+                                    <button class="text-indigo-600 hover:text-indigo-800 text-sm font-medium">
+                                        View Details <i class="fas fa-chevron-right ml-1"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Course 3 -->
+                    <div class="course-card bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300" data-category="foundation">
+                        <img src="https://placehold.co/600x400" alt="Science laboratory with beakers and molecular models" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex items-baseline">
+                                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-indigo-100 text-indigo-800">
+                                    Foundation
+                                </span>
+                                <span class="ml-2 text-xs text-gray-500">Grades 9-12</span>
+                            </div>
+                            <h4 class="mt-2 text-lg font-bold text-gray-900">Integrated Science Program</h4>
+                            <p class="mt-1 text-gray-600">
+                                Physics, Chemistry and Biology taught with real-world applications and experimental learning.
+                            </p>
+                            <div class="mt-4">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-indigo-600 font-medium">₹2,999/month</span>
+                                    <button class="text-indigo-600 hover:text-indigo-800 text-sm font-medium">
+                                        View Details <i class="fas fa-chevron-right ml-1"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                   
+                    <!-- Course 6 -->
+                    <div class="course-card bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300" data-category="foundation">
+                        <img src="c:\Users\ACER\OneDrive\Desktop\project material\images (2).jpg" alt="Student solving math problems with digital tablet" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <div class="flex items-baseline">
+                                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-indigo-100 text-indigo-800">
+                                    Foundation
+                                </span>
+                                <span class="ml-2 text-xs text-gray-500">Grades 6-8</span>
+                            </div>
+                            <h4 class="mt-2 text-lg font-bold text-gray-900">Junior Scholars Program</h4>
+                            <p class="mt-1 text-gray-600">
+                                Build strong fundamentals in Math and Science through interactive learning and projects.
+                            </p>
+                            <div class="mt-4">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-indigo-600 font-medium">₹999/month</span>
+                                    <button class="text-indigo-600 hover:text-indigo-800 text-sm font-medium">
+                                        View Details <i class="fas fa-chevron-right ml-1"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule & Pricing Section -->
+    <section id="pricing" class="py-12 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">Get Started</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Schedule & Pricing
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+                    Flexible plans designed to fit every student's needs and schedule
+                </p>
+            </div>
+
+            <div class="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2">
+                <!-- Pricing Plans -->
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Our Pricing Plans</h3>
+                    <div class="space-y-4">
+                        <!-- Plan 1 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="text-lg font-bold text-gray-900">Basic Learning</h4>
+                                    <p class="mt-1 text-gray-600">Group classes, recorded lectures, basic tests</p>
+                                </div>
+                                <div class="bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full text-sm font-medium">
+                                    ₹5,999/month
+                                </div>
+                            </div>
+                            <ul class="mt-4 space-y-2 text-gray-600">
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                    10-12 live classes per month
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                    Access to recorded lectures
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                    Weekly quizzes
+                                </li>
+                                <li class="flex items-center text-gray-400">
+                                    <i class="fas fa-times-circle text-red-300 mr-2"></i>
+                                    No 1:1 doubt sessions
+                                </li>
+                            </ul>
+                            <button class="mt-4 w-full bg-indigo-600 hover:bg-indigo-700 text-white py-2 rounded-md">
+                                Choose Plan
+                            </button>
+                        </div>
+                        <!-- Plan 2 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md border-2 border-indigo-300">
+                            <div class="absolute top-0 right-0 bg-indigo-600 text-white text-xs font-bold px-2 py-1 rounded-bl-md">
+                                Most Popular
+                            </div>
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="text-lg font-bold text-gray-900">Premium Learning</h4>
+                                    <p class="mt-1 text-gray-600">Everything in Basic plus personalized attention</p>
+                                </div>
+                                <div class="bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full text-sm font-medium">
+                                    ₹1,499/month
+                                </div>
+                            </div>
+                            <ul class="mt-4 space-y-2 text-gray-600">
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                    15-20 live classes per month
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                    All recorded lectures
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                    Weekly tests with analysis
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                    2 one-on-one doubt sessions
+                                </li>
+                            </ul>
+                            <button class="mt-4 w-full bg-indigo-600 hover:bg-indigo-700 text-white py-2 rounded-md">
+                                Choose Plan
+                            </button>
+                        </div>
+                        <!-- Plan 3 -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h4 class="text-lg font-bold text-gray-900">Elite Coaching</h4>
+                                    <p class="mt-1 text-gray-600">Personalized coaching for competitive exams</p>
+                                </div>
+                                <div class="bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full text-sm font-medium">
+                                    ₹999/month
+                                </div>
+                            </div>
+                            <ul class="mt-4 space-y-2 text-gray-600">
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                    25+ live classes per month
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                    Full library access
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                    Daily problem sets & mock tests
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                                    Weekly one-on-one mentoring
+                                </li>
+                            </ul>
+                            <button class="mt-4 w-full bg-indigo-600 hover:bg-indigo-700 text-white py-2 rounded-md">
+                                Choose Plan
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Calendar -->
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Upcoming Batches</h3>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <div id="calendar" class="mb-6">
+                            <!-- Calendar will be inserted here by JavaScript -->
+                            <img src="https://placehold.co/600x400" alt="Interactive calendar showing upcoming course batches and availability" class="w-full h-auto rounded-md">
+                        </div>
+                        <div class="space-y-4">
+                            <div>
+                                <h4 class="font-medium text-gray-900">Upcoming Batch Starts</h4>
+                                <ul class="mt-2 space-y-2 text-gray-600">
+                                    <li class="flex items-center">
+                                        <i class="fas fa-circle text-xs text-indigo-500 mr-2"></i>
+                                        <span>June 15, 2023 - JEE Advanced Comprehensive (Regular Batch)</span>
+                                    </li>
+                                    <li class="flex items-center">
+                                        <i class="fas fa-circle text-xs text-indigo-500 mr-2"></i>
+                                        <span>June 20, 2023 - NEET Complete Preparation (Weekend Batch)</span>
+                                    </li>
+                                    <li class="flex items-center">
+                                        <i class="fas fa-circle text-xs text-indigo-500 mr-2"></i>
+                                        <span>July 1, 2023 - SAT/ACT Excellence Program (Summer Intensive)</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="pt-4 mt-4 border-t border-gray-200">
+                                <h4 class="font-medium text-gray-900">Book a Free Demo Class</h4>
+                                <p class="mt-1 text-gray-600">
+                                    Experience our teaching methodology before enrolling in a course.
+                                </p>
+                                <form class="mt-4 space-y-4">
+                                    <div>
+                                        <label for="demo-course" class="block text-sm font-medium text-gray-700">Select Course</label>
+                                        <select id="demo-course" class="mt-1 block w-full pl-3 pr-10 py-2 text-base border-gray-300 focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm rounded-md">
+                                            <option>Select a course</option>
+                                            
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label for="demo-date" class="block text-sm font-medium text-gray-700">Preferred Date</label>
+                                        <input type="date" id="demo-date" class="mt-1 block w-full pl-3 pr-10 py-2 text-base border-gray-300 focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm rounded-md">
+                                    </div>
+                                    <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white py-2 px-4 rounded-md">
+                                        Request Demo
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Resources -->
+    <section id="resources" class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">Resources</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Enhance Your Learning
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+                    Access premium study materials and tools curated by our experts
+                </p>
+            </div>
+
+            <div class="mt-10">
+                <div class="grid grid-cols-1 gap-8 md:grid-cols-2">
+                    <!-- AI Generated Notes -->
+                    <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-indigo-500">
+                        <div class="flex items-center">
+                            <div class="flex-shrink-0 bg-indigo-100 p-3 rounded-lg">
+                                <i class="fas fa-book-open text-indigo-600 text-xl"></i>
+                            </div>
+                            <h3 class="ml-4 text-xl font-bold text-gray-900">AI-Generated Notes</h3>
+                        </div>
+                        <p class="mt-4 text-gray-600">
+                            Access comprehensive chapter-wise notes automatically generated by our AI system, customized to your learning style and syllabus requirements.
+                        </p>
+                        <div class="mt-6 grid grid-cols-1 gap-4">
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-check text-green-500 mt-1"></i>
+                                </div>
+                                <p class="ml-3 text-gray-600">Automatically summarized key concepts</p>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-check text-green-500 mt-1"></i>
+                                </div>
+                                <p class="ml-3 text-gray-600">Highlighted important formulas and definitions</p>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-check text-green-500 mt-1"></i>
+                                </div>
+                                <p class="ml-3 text-gray-600">Available in PDF and audio formats</p>
+                            </div>
+                        </div>
+                        <button class="mt-6 text-indigo-600 hover:text-indigo-800 font-medium flex items-center">
+                            Explore Notes Library <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+
+                    <!-- Quiz Generator -->
+                    <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-green-500">
+                        <div class="flex items-center">
+                            <div class="flex-shrink-0 bg-green-100 p-3 rounded-lg">
+                                <i class="fas fa-question-circle text-green-600 text-xl"></i>
+                            </div>
+                            <h3 class="ml-4 text-xl font-bold text-gray-900">AI Quiz Generator</h3>
+                        </div>
+                        <p class="mt-4 text-gray-600">
+                            Generate personalized quizzes on any topic with varying difficulty levels to test your understanding and identify improvement areas.
+                        </p>
+                        <div class="mt-6">
+                            <div class="flex items-center justify-between">
+                                <div class="flex-1 min-w-0">
+                                    <p class="text-sm font-medium text-gray-900 truncate">Create New Quiz</p>
+                                    <p class="text-sm text-gray-500">Enter topic to begin</p>
+                                </div>
+                                <div class="ml-4 flex-shrink-0">
+                                    <button class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-md text-sm font-medium">
+                                        Generate
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="mt-4">
+                                <input type="text" class="shadow-sm focus:ring-green-500 focus:border-green-500 block w-full sm:text-sm border-gray-300 rounded-md p-2 border" placeholder="E.g. Organic Chemistry, Trigonometry">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Video Lectures -->
+                    <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-purple-500">
+                        <div class="flex items-center">
+                            <div class="flex-shrink-0 bg-purple-100 p-3 rounded-lg">
+                                <i class="fas fa-video text-purple-600 text-xl"></i>
+                            </div>
+                            <h3 class="ml-4 text-xl font-bold text-gray-900">Recorded Video Lectures</h3>
+                        </div>
+                        <p class="mt-4 text-gray-600">
+                            Learn at your own pace with our extensive library of high-quality video lectures, all with AI-generated transcripts and captions.
+                        </p>
+                        <div class="mt-6">
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="bg-purple-50 rounded-md p-3 flex items-center">
+                                    <i class="fas fa-closed-captioning text-purple-600 mr-2"></i>
+                                    <span class="text-sm text-purple-800">Auto Captions</span>
+                                </div>
+                                <div class="bg-purple-50 rounded-md p-3 flex items-center">
+                                    <i class="fas fa-bookmark text-purple-600 mr-2"></i>
+                                    <span class="text-sm text-purple-800">Bookmark Moments</span>
+                                </div>
+                                <div class="bg-purple-50 rounded-md p-3 flex items-center">
+                                    <i class="fas fa-search text-purple-600 mr-2"></i>
+                                    <span class="text-sm text-purple-800">Search Transcripts</span>
+                                </div>
+                                <div class="bg-purple-50 rounded-md p-3 flex items-center">
+                                    <i class="fas fa-download text-purple-600 mr-2"></i>
+                                    <span class="text-sm text-purple-800">Download Videos</span>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="mt-6 text-purple-600 hover:text-purple-800 font-medium flex items-center">
+                            Browse Video Library <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+
+                    <!-- Audio Summaries -->
+                    <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-blue-500">
+                        <div class="flex items-center">
+                            <div class="flex-shrink-0 bg-blue-100 p-3 rounded-lg">
+                                <i class="fas fa-headphones text-blue-600 text-xl"></i>
+                            </div>
+                            <h3 class="ml-4 text-xl font-bold text-gray-900">Audio Lecture Summaries</h3>
+                        </div>
+                        <p class="mt-4 text-gray-600">
+                            Convert any notes or study material into natural-sounding audio summaries for learning on the go.
+                        </p>
+                        <div class="mt-6">
+                            <div class="relative">
+                                <label for="voice-select" class="sr-only">Voice</label>
+                                <select id="voice-select" class="block w-full pl-3 pr-10 py-2 text-base border-gray-300 focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm rounded-md">
+                                    <option>Select Voice</option>
+                                    <option>Male - Clear (Default)</option>
+                                    <option>Female - Professional</option>
+                                    <option>Male - Slow & Clear</option>
+                                    <option>Female - Energetic</option>
+                                </select>
+                            </div>
+                            <div class="mt+4 flex items-center justify-between">
+                                <button class="mt-4 bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md text-sm font-medium flex items-center">
+                                    <i class="fas fa-microphone mr-2"></i> Record Summary
+                                </button>
+                                <button class="mt-4 text-blue-600 hover:text-blue-800 font-medium flex items-center">
+                                    <i class="fas fa-music mr-2"></i> Browse Audio Library
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Request Section -->
+    <section id="demo" class="py-12 bg-yellow-700 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-8">
+                <div class="lg:col-span-6">
+                    <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">
+                        Ready to transform your learning experience?
+                    </h2>
+                    <p class="mt-3 text-xl text-indigo-200">
+                        Schedule a free demo class with our expert faculty and experience teaching like never before.
+                    </p>
+                    <div class="mt-8">
+                        <div class="inline-flex rounded-md shadow">
+                            <a href="#" class="inline-flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-indigo-600 bg-white hover:bg-indigo-50">
+                                Book Free Demo
+                            </a>
+                        </div>
+                        <div class="ml-3 inline-flex">
+                            <a href="#" class="inline-flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-indigo-200 bg-indigo-600 hover:bg-opacity-75">
+                                <i class="fas fa-phone-alt mr-2"></i> Call Us
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12 lg:mt-0 lg:col-span-6">
+                    <img src="https://placehold.co/600x400" alt="Happy student receiving tutoring from instructor in modern classroom" class="w-full rounded-lg shadow-xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">Get In Touch</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Contact Us
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+                    Have questions? Our team is here to help you with all your learning needs.
+                </p>
+            </div>
+
+            <div class="mt-10">
+                <div class="grid grid-cols-1 gap-8 md:grid-cols-2">
+                    <!-- Contact Form -->
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-lg font-medium text-gray-900">Send us a message</h3>
+                        <form class="mt-6 space-y-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                                <input type="text" id="name" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                                <input type="email" id="email" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-700">Phone Number</label>
+                                <input type="tel" id="phone" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-700">Your Message</label>
+                                <textarea id="message" rows="4" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-indigo-500 focus:border-indigo-500"></textarea>
+                            </div>
+                            <div>
+                                <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white py-2 px-4 rounded-md">
+                                    Send Message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div>
+                        <h3 class="text-lg font-medium text-gray-900">Contact Information</h3>
+                        <div class="mt-6 space-y-4">
+                            <div class="flex">
+                                <div class="flex-shrink-0">
+                                    <i class="h-6 w-6 text-indigo-500 fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="ml-3">
+                                    <p class="text-sm font-medium text-gray-900">Our Location</p>
+                                    <p class="text-sm text-gray-500">1st,floor,Rolex Heights,subhash Nagar,jogehwari(East),Mumbai-60</p>
+                                </div>
+                            </div>
+                            <div class="flex">
+                                <div class="flex-shrink-0">
+                                    <i class="h-6 w-6 text-indigo-500 fas fa-phone-alt"></i>
+                                </div>
+                                <div class="ml-3">
+                                    <p class="text-sm font-medium text-gray-900">Phone</p>
+                                    <p class="text-sm text-gray-500">970286651</p>
+                                    <p class="text-sm text-gray-500">8779909577</p>
+                                </div>
+                            </div>
+                            <div class="flex">
+                                <div class="flex-shrink-0">
+                                    <i class="h-6 w-6 text-indigo-500 fas fa-envelope"></i>
+                                </div>
+                                <div class="ml-3">
+                                    <p class="text-sm font-medium text-gray-900">Email</p>
+                                    <p class="text-sm text-gray-500">classiccoachingclasses@gmail.com</p>
+                                    <p class="text-sm text-gray-500">shabinashaikh2162@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="flex">
+                                <div class="flex-shrink-0">
+                                    <i class="h-6 w-6 text-indigo-500 fas fa-clock"></i>
+                                </div>
+                                <div class="ml-3">
+                                    <p class="text-sm font-medium text-gray-900">Working Hours</p>
+                                    <p class="text-sm text-gray-500">Monday - Saturday: 4:00 PM - 9:30 PM</p>
+                                    <p class="text-sm text-gray-500">Sunday: closed</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-6">
+                            <h4 class="text-sm font-medium text-gray-900">Connect with us</h4>
+                            <div class="flex mt-2 space-x-4">
+                                <a href="#" class="text-gray-400 hover:text-indigo-600">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="text-gray-400 hover:text-indigo-600">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="text-gray-400 hover:text-indigo-600">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="text-gray-400 hover:text-indigo-600">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="#" class="text-gray-400 hover:text-indigo-600">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                                <a href="#" class="text-gray-400 hover:text-indigo-600">
+                                    <i class="fab fa-whatsapp"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-12 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Quick Links</h3>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Home</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">About Us</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Courses</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Pricing</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Resources</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Courses</h3>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Mathematics</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Science</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Competitive Exams</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">College Prep</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Junior Program</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Resources</h3>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Study Notes</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Practice Tests</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Video Library</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Blog</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Legal</h3>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Terms of Service</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Refund Policy</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Sitemap</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between">
+                <div class="flex items-center">
+                    <img src="c:\Users\ACER\OneDrive\Desktop\project material\WhatsApp Image 2025-08-16 at 1.07.38 PM.jpeg" alt="Classic Coaching Classes logo minimal version" class="h-8 w-auto">
+                    <span class="ml-2 text-xl font-bold text-white">Classic Coaching Classes</span>
+                </div>
+                <p class="mt-4 md:mt-0 text-base text-gray-400">
+                    &copy; Classic Coaching Classes. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Chatbot -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <div id="chatbot-container" class="chatbot-container h-[500px] w-80 bg-white rounded-lg shadow-xl flex flex-col transition-all duration-300">
+            <div class="bg-pink-600 text-white p-4 rounded-t-lg flex justify-between items-center">
+                <div class="flex items-center">
+                    <img src="c:\Users\ACER\OneDrive\Desktop\project material\WhatsApp Image 2025-08-16 at 1.07.38 PM.jpeg" alt="AI Chatbot avatar with friendly digital assistant appearance" class="h-8 w-8 rounded-full">
+                    <span class="ml-2 font-medium">Classic coaching Assistant</span>
+                </div>
+                <button id="minimize-chat" class="text-white hover:text-indigo-200 focus:outline-none">
+                    <i class="fas fa-window-minimize"></i>
+                </button>
+            </div>
+            <div id="chat-messages" class="flex-1 p-4 overflow-y-auto space-y-3">
+                <div class="flex justify-start">
+                    <div class="bg-gray-100 rounded-lg p-3 max-w-xs">
+                        <p class="text-sm">Hello! I'm your Classic coaching assistant. How can I help you today?</p>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 p-4">
+                <div class="flex rounded-md shadow-sm">
+                    <input type="text" id="chat-input" class="flex-1 rounded-l-md border-gray-300 focus:ring-indigo-500 focus:border-indigo-500 block w-full p-2 text-sm border" placeholder="Type your question...">
+                    <button id="send-message" class="inline-flex items-center px-3 rounded-r-md border border-l-0 border-gray-300 bg-pink-600 text-white">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <button id="chat-trigger" class="bg-indigo-600 text-white h-14 w-14 rounded-full shadow-lg flex items-center justify-center hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+            <i class="fas fa-comment-dots text-xl"></i>
+        </button>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Video Modal
+        document.getElementById('watch-video').addEventListener('click', function() {
+            document.getElementById('video-modal').classList.remove('hidden');
+        });
+
+        document.getElementById('close-modal').addEventListener('click', function() {
+            document.getElementById('video-modal').classList.add('hidden');
+        });
+
+        // Course Tabs
+        const tabs = document.querySelectorAll('#course-tabs button');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', function() {
+                // Update tab styling
+                tabs.forEach(t => t.classList.remove('border-indigo-500', 'text-indigo-600'));
+                tabs.forEach(t => t.classList.add('border-transparent', 'text-gray-500', 'hover:text-gray-700', 'hover:border-gray-300'));
+                this.classList.remove('border-transparent', 'text-gray-500', 'hover:text-gray-700', 'hover:border-gray-300');
+                this.classList.add('border-indigo-500', 'text-indigo-600');
+                
+                // Filter courses
+                const category = this.getAttribute('data-category');
+                const courses = document.querySelectorAll('.course-card');
+                courses.forEach(course => {
+                    if (category === 'all' || course.getAttribute('data-category') === category) {
+                        course.classList.remove('hidden');
+                    } else {
+                        course.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        // Course Recommender
+        document.getElementById('recommend-btn').addEventListener('click', function() {
+            const goal = document.getElementById('goal').value;
+            const strength = document.getElementById('strengths').value;
+            const weakness = document.getElementById('weakness').value;
+            
+            let recommendation = '';
+            if (goal === 'Select your goal' || strength === 'Select your strengths' || weakness === 'Select your weaknesses') {
+                recommendation = 'Please answer all questions to get a course recommendation.';
+            } else {
+                // Simple recommendation logic (would be more sophisticated in real implementation)
+                if (goal === 'competitive') {
+                    if (weakness === 'Mathematics') {
+                        recommendation = 'We recommend our <strong>JEE Advanced Comprehensive</strong> course with extra math support.';
+                    } else {
+                        recommendation = 'Our <strong>JEE Advanced Comprehensive</strong> course would be perfect for your competitive exam preparation.';
+                    }
+                } else if (goal === 'college') {
+                    recommendation = 'Our <strong>SAT/ACT Excellence Program</strong> will help you prepare for college admissions.';
+                } else if (goal === 'high_school') {
+                    if (weakness === 'Mathematics') {
+                        recommendation = 'Consider <strong>Complete Mathematics Mastery</strong> to strengthen your fundamentals.';
+                    } else if (weakness === 'Physics') {
+                        recommendation = 'The <strong>Integrated Science Program</strong> would help improve your physics understanding.';
+                    } else {
+                        recommendation = 'Our <strong>Foundation Program</strong> would support your school curriculum needs.';
+                    }
+                } else {
+                    recommendation = 'Our <strong>Junior Scholars Program</strong> helps develop critical problem-solving skills.';
+                }
+            }
+            
+            document.getElementById('recommended-course').innerHTML = recommendation;
+            document.getElementById('recommendation-result').classList.remove('hidden');
+        });
+
+        // Chatbot Functionality
+        let chatOpen = false;
+        const chatbotContainer = document.getElementById('chatbot-container');
+        const chatTrigger = document.getElementById('chat-trigger');
+        const minimizeChat = document.getElementById('minimize-chat');
+        const chatInput = document.getElementById('chat-input');
+        const chatMessages = document.getElementById('chat-messages');
+        const sendMessageBtn = document.getElementById('send-message');
+
+        chatTrigger.addEventListener('click', function() {
+            if (!chatOpen) {
+                chatbotContainer.classList.remove('collapsed');
+                chatOpen = true;
+            }
+        });
+
+        minimizeChat.addEventListener('click', function() {
+            chatbotContainer.classList.add('collapsed');
+            chatOpen = false;
+        });
+
+        function addBotMessage(text) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = 'flex justify-start';
+            messageDiv.innerHTML = `<div class="bg-gray-100 rounded-lg p-3 max-w-xs"><p class="text-sm">${text}</p></div>`;
+            chatMessages.appendChild(messageDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        function addUserMessage(text) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = 'flex justify-end';
+            messageDiv.innerHTML = `<div class="bg-indigo-600 text-white rounded-lg p-3 max-w-xs"><p class="text-sm">${text}</p></div>`;
+            chatMessages.appendChild(messageDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        sendMessageBtn.addEventListener('click', function() {
+            const message = chatInput.value.trim();
+            if (message) {
+                addUserMessage(message);
+                chatInput.value = '';
+                
+                // Simple bot responses (would integrate with AI in real implementation)
+                let botResponse = '';
+                if (message.toLowerCase().includes('hi') || message.toLowerCase().includes('hello')) {
+                    botResponse = 'Hello! How can I assist you today? You can ask about courses, schedules, or pricing.';
+                } else if (message.toLowerCase().includes('course') && message.toLowerCase().includes('recommend')) {
+                    botResponse = 'Our AI course recommender can suggest the best program for you. What are your academic goals and subjects of interest?';
+                } else if (message.toLowerCase().includes('when') && message.toLowerCase().includes('start')) {
+                    botResponse = 'Our next batches start on June 15th (Regular) and July 1st (Intensive). Would you like me to check availability for a specific course?';
+                } else if (message.toLowerCase().includes('price') || message.toLowerCase().includes('cost')) {
+                    botResponse = 'Prices range from ₹5,999-₹14,999/month depending on the program. Our foundation courses start at ₹5,999 while competitive exam coaching is ₹12,999-₹14,999. Would you like detailed pricing for a specific course?';
+                } else if (message.toLowerCase().includes('demo') || message.toLowerCase().includes('trial')) {
+                    botResponse = 'You can book a free demo class <a href="#demo" class="underline">here</a>. Which subject would you like to experience?';
+                } else {
+                    botResponse = 'Thanks for your message! A human representative will get back to you soon. For immediate assistance, you can also call us at +1 (555) 123-4567.';
+                }
+                
+                setTimeout(() => {
+                    addBotMessage(botResponse);
+                }, 500);
+            }
+        });
+
+        chatInput.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                sendMessageBtn.click();
+            }
+        });
+
+        // Faculty Video Playback (mock function)
+        function playFacultyVideo(professor) {
+            alert(`Playing introduction video for Professor ${professor}. This would show a real video in the actual implementation.`);
+        }
+
+        // Testimonial Audio Playback (mock function)
+        function playTestimonialAudio(id) {
+            alert(`Playing audio testimonial ${id}. This would play an AI-generated audio in the actual implementation.`);
+        }
+    </script>
+</body>
+</html>
